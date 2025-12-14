@@ -1,0 +1,16 @@
+﻿# dependencies
+/vendor/
+node_modules/
+
+# environment / secrets
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# logs
+*.log
